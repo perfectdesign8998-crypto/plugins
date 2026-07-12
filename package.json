@@ -34,7 +34,7 @@
     "jest-junit": "^16.0.0",
     "jest-specific-snapshot": "^8.0.0",
     "semver": "^7.7.2",
-    "simple-git": "^3.27.0",
+    "simple-git": "^3.36.0",
     "ts-jest": "^29.3.4",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
